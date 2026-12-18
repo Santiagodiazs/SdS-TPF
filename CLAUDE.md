@@ -50,3 +50,12 @@ el sistema, los observables y las variables; esta carpeta es el repo del proyect
 - Figuras sin título, ejes con nombre y unidades, notación científica con superíndice, fuente grande.
 - Declarar en la presentación qué agente de IA se usó y cómo.
 - Textos y comentarios en español.
+
+## Código
+- `src/Embarque.h`: tipos y API (`armarCola`, `simular`). `src/Estrategias.cpp`: colas. `src/Simulacion.cpp`: motor por eventos.
+  `src/main.cpp`: línea de comandos y archivos de salida. `tests/test_embarque.cpp`: verificaciones (motor con assert activos).
+- Compilar: `cmake -S . -B build && cmake --build build`. Verificar: `./build/test_embarque` (imprime OK).
+- Correr: `./build/embarque [aleatoria|atras|steffen] [N] [semilla] [carpeta] [--grupos K] [--sin-eventos]`.
+  Imprime `Tb <s> Ti <s> Tf <adim>` (Ti y Tf promediados sobre pasajeros). Escribe `pasajeros.txt` (id fila asiento valija
+  t_entrada t_sentado Ti Tf) y `eventos.txt` (t id evento nodo; eventos ENTRA SALTA BLOQUEADO LLEGA VALIJA ACOMODANDOSE SENTADO).
+- Steffen implementado como en Steffen (2008): 30A 28A … 2A, 30F … 2F, 29A … 1A, 29F … 1F; después B/E y C/D igual.
