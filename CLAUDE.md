@@ -59,3 +59,6 @@ el sistema, los observables y las variables; esta carpeta es el repo del proyect
   Imprime `Tb <s> Ti <s> Tf <adim>` (Ti y Tf promediados sobre pasajeros). Escribe `pasajeros.txt` (id fila asiento valija
   t_entrada t_sentado Ti Tf) y `eventos.txt` (t id evento nodo; eventos ENTRA SALTA BLOQUEADO LLEGA VALIJA ACOMODANDOSE SENTADO).
 - Steffen implementado como en Steffen (2008): 30A 28A … 2A, 30F … 2F, 29A … 1A, 29F … 1F; después B/E y C/D igual.
+- Animación: `python3 scripts/animar.py <carpeta> [--guardar x.mp4|x.gif] [--foto t --guardar x.png] [--dt 0.5] [--fps 20]`.
+  Colores: azul camina, naranja valija, rojo bloqueado (titila si espera que le abran paso), gris sentado,
+  gris transparente sentado abriendo paso. Con dt 0.5 y 20 fps el video va a 10× (Steffen 180: ~25 s de video, ~45 s de render).
