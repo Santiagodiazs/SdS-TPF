@@ -1,0 +1,42 @@
+# --- C++ / CMake ---
+/build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+Makefile
+*.o
+*.obj
+*.a
+*.so
+*.exe
+*.out
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Salidas de simulación y postprocesamiento (se regeneran) ---
+output/
+resultados/
+figuras/
+*.log
+*.mp4
+*.gif
+*.zip
+
+# --- Editores y sistema ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
